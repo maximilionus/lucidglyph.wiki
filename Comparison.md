@@ -1,7 +1,8 @@
-## Reference Page
-https://maximilionus.github.io/font-test-web/
+Reference: https://maximilionus.github.io/font-test-web/
 
-## Versions 0.5.0 - 0.7.0
+
+<details><summary>Versions 0.5.0 - 0.8.0</summary>
+
 ### Normal
 ![normal](https://github.com/user-attachments/assets/78f2270a-c0dc-421c-be51-b8be053dbe78)
 
@@ -11,8 +12,11 @@ https://maximilionus.github.io/font-test-web/
 ### Original
 ![original](https://github.com/user-attachments/assets/50669a3d-00f5-41bc-b53c-b6798bb6cc2f)
 
+</details>
 
-## Version 0.4.0
+
+<details><summary>Versions 0.4.0</summary>
+
 ### Normal
 ![normal](https://github.com/user-attachments/assets/4fa31d74-84b6-4ea8-92d0-3e799d854a7d)
 
@@ -22,8 +26,11 @@ https://maximilionus.github.io/font-test-web/
 ### Original
 ![original](https://github.com/user-attachments/assets/adb33c38-4f96-4016-b332-4552a47bff3e)
 
+</details>
 
-## Version 0.3.0
+
+<details><summary>Versions 0.3.0</summary>
+
 ### Normal
 ![normal](https://github.com/user-attachments/assets/4138ba16-1510-4b4e-9d9b-0046fdb14640)
 
@@ -32,3 +39,5 @@ https://maximilionus.github.io/font-test-web/
 
 ### Original
 ![original](https://github.com/user-attachments/assets/52fb4373-fa03-4225-b769-7a8cb33ee28d)
+
+</details>

@@ -1,4 +1,4 @@
-Reference: https://maximilionus.github.io/font-test-web/
+Reference: https://maximilionus.github.io/font-test
 
 
 <details><summary>Versions 0.7.0 - 0.8.0</summary>

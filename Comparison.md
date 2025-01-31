@@ -1,7 +1,16 @@
 Reference: https://maximilionus.github.io/font-test-web/
 
 
-<details><summary>Versions 0.5.0 - 0.8.0</summary>
+<details><summary>Versions 0.7.0 - 0.8.0</summary>
+
+| Lucidglyph | Original |
+| :--------: | :------: |
+| ![normal](https://github.com/user-attachments/assets/78f2270a-c0dc-421c-be51-b8be053dbe78) | ![original](https://github.com/user-attachments/assets/50669a3d-00f5-41bc-b53c-b6798bb6cc2f) |
+
+</details>
+
+
+<details><summary>Versions 0.5.0 - 0.6.0</summary>
 
 | Normal | Full | Original |
 | :----: | :--: | :------: |

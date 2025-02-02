@@ -5,6 +5,13 @@ Reference: https://maximilionus.github.io/font-test
 
 | Lucidglyph | Original |
 | :--------: | :------: |
+| ![0 9 0-on](https://github.com/user-attachments/assets/fa5fff4f-2690-4c01-84df-e8a3920f5355) | ![original](https://github.com/user-attachments/assets/3032d321-22d4-4269-8a07-fbc4ec7c26ff) |
+
+
+## Versions 0.7.0 - 0.8.0
+
+| Lucidglyph | Original |
+| :--------: | :------: |
 | ![on](https://github.com/user-attachments/assets/067d7a95-486d-49d6-ab7c-46e0210aa0ac) | ![original](https://github.com/user-attachments/assets/3032d321-22d4-4269-8a07-fbc4ec7c26ff) |
 
 ## Versions 0.5.0 - 0.6.0

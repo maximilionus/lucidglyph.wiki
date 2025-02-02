@@ -1,7 +1,7 @@
 Reference: https://maximilionus.github.io/font-test
 
 
-## Versions 0.7.0 - 0.8.0
+## Version 0.9.0
 
 | Lucidglyph | Original |
 | :--------: | :------: |

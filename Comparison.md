@@ -1,4 +1,7 @@
-Reference: https://maximilionus.github.io/font-test
+## Reference
+- Page: https://maximilionus.github.io/font-test
+- Browser: Firefox
+- OS: Fedora 41
 
 
 ## Version 0.9.0

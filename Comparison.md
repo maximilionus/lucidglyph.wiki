@@ -4,8 +4,8 @@
 
 ## Version 0.9.0 - 0.10.1
 
-- Browser: Firefox 135
-- OS: Fedora 41
+- Browser: Firefox
+- OS: Fedora
 
 | Lucidglyph | Original |
 | :--------: | :------: |
@@ -15,7 +15,7 @@
 ## Versions 0.7.0 - 0.8.0
 
 - Browser: Firefox
-- OS: Fedora 41
+- OS: Fedora
 
 | Lucidglyph | Original |
 | :--------: | :------: |
@@ -23,8 +23,8 @@
 
 ## Versions 0.5.0 - 0.6.0
 
-- Browser: Firefox 135
-- OS: Fedora 40
+- Browser: Firefox
+- OS: Fedora
 
 | Normal | Full | Original |
 | :----: | :--: | :------: |
@@ -41,7 +41,7 @@
 | ![normal](https://github.com/user-attachments/assets/4fa31d74-84b6-4ea8-92d0-3e799d854a7d) | ![full](https://github.com/user-attachments/assets/0cb0b593-8906-41f5-9597-ecc6a2b6b410) | ![original](https://github.com/user-attachments/assets/adb33c38-4f96-4016-b332-4552a47bff3e) |
 
 
-Versions 0.3.0
+## Version 0.3.0
 
 - Browser: Chromium
 - OS: Fedora

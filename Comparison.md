@@ -2,7 +2,7 @@
 - Page: https://maximilionus.github.io/font-test
 
 
-## Versions 0.9.0 - 0.11.0
+## Versions 0.9.0 to 0.11.0
 
 - Browser: Firefox
 - OS: Fedora
@@ -12,7 +12,7 @@
 | ![0 9 0-on](https://github.com/user-attachments/assets/fa5fff4f-2690-4c01-84df-e8a3920f5355) | ![original](https://github.com/user-attachments/assets/3032d321-22d4-4269-8a07-fbc4ec7c26ff) |
 
 
-## Versions 0.7.0 - 0.8.0
+## Versions 0.7.0 to 0.8.0
 
 - Browser: Firefox
 - OS: Fedora
@@ -21,7 +21,7 @@
 | :--------: | :------: |
 | ![on](https://github.com/user-attachments/assets/067d7a95-486d-49d6-ab7c-46e0210aa0ac) | ![original](https://github.com/user-attachments/assets/3032d321-22d4-4269-8a07-fbc4ec7c26ff) |
 
-## Versions 0.5.0 - 0.6.0
+## Versions 0.5.0 to 0.6.0
 
 - Browser: Firefox
 - OS: Fedora
@@ -31,7 +31,7 @@
 | ![normal](https://github.com/user-attachments/assets/78f2270a-c0dc-421c-be51-b8be053dbe78) | ![full](https://github.com/user-attachments/assets/a1b8e887-a383-4618-adfc-3b764d77a7bd) | ![original](https://github.com/user-attachments/assets/50669a3d-00f5-41bc-b53c-b6798bb6cc2f) |
 
 
-## Versions 0.4.0
+## Version 0.4.0
 
 - Browser: Firefox
 - OS: Fedora

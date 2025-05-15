@@ -2,6 +2,17 @@
 - Page: https://maximilionus.github.io/font-test
 
 
+## Version 0.11.0
+
+- Browser: Firefox
+- OS: Fedora
+
+
+| Lucidglyph | Original |
+| :--------: | :------: |
+| ![0.11.0](https://github.com/user-attachments/assets/4ece632d-4206-4aef-8383-00b6b5a5cbf4) | ![original](https://github.com/user-attachments/assets/c43fa7e8-0132-4531-9693-385d7f4c530f) |
+
+
 ## Versions 0.9.0 to 0.10.1
 
 - Browser: Firefox

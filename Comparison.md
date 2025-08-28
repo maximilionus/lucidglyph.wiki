@@ -2,7 +2,7 @@
 - Page: https://maximilionus.github.io/font-test
 
 
-## Versions 0.11.0 to 0.11.1
+## Versions 0.11.0 to 0.12.0
 
 - Browser: Firefox
 - OS: Fedora

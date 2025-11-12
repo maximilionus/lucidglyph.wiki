@@ -4,8 +4,9 @@
 
 ## Versions 0.11.0 to 0.12.0
 
-- Browser: Firefox
-- OS: Fedora
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 
 | Lucidglyph | Original |
@@ -15,8 +16,9 @@
 
 ## Versions 0.9.0 to 0.10.1
 
-- Browser: Firefox
-- OS: Fedora
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 | Lucidglyph | Original |
 | :--------: | :------: |
@@ -25,8 +27,9 @@
 
 ## Versions 0.7.0 to 0.8.0
 
-- Browser: Firefox
-- OS: Fedora
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 | Lucidglyph | Original |
 | :--------: | :------: |
@@ -34,8 +37,9 @@
 
 ## Versions 0.5.0 to 0.6.0
 
-- Browser: Firefox
-- OS: Fedora
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 | Normal | Full | Original |
 | :----: | :--: | :------: |
@@ -44,8 +48,9 @@
 
 ## Version 0.4.0
 
-- Browser: Firefox
-- OS: Fedora
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 | Normal | Full | Original |
 | :----: | :--: | :------: |
@@ -54,8 +59,9 @@
 
 ## Version 0.3.0
 
-- Browser: Chromium
-- OS: Fedora
+Browser: Chromium  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
 
 | Normal | Full | Original |
 | :----: | :--: | :------: |

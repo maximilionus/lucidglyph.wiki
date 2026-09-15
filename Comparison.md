@@ -1,6 +1,16 @@
 ## Reference
 - Page: https://maximilionus.github.io/font-test
 
+## Version 0.16.0
+
+Browser: Firefox  
+OS: Fedora  
+Screen: 2560x1440 27" (109 PPI)
+
+| Lucidglyph | Original |
+| :--------: | :------: |
+| <img alt="0.16.0" src="https://github.com/user-attachments/assets/53913477-9bbb-4974-8bda-ada4303f70f7" /> | <img alt="Original" src="https://github.com/user-attachments/assets/bffd9ae6-2a4a-49b4-81e4-e05c2d7f2784" /> |
+
 ## Versions 0.14.0 to 0.15.0
 
 Browser: Firefox  
@@ -9,7 +19,7 @@ Screen: 2560x1440 27" (109 PPI)
 
 | Lucidglyph | Original |
 | :--------: | :------: |
-| <img alt="0.14.0" src="https://github.com/user-attachments/assets/184a5c74-b7b1-4c21-ada7-0cf2adca3549" /> | <img alt="Original" src="https://github.com/user-attachments/assets/bffd9ae6-2a4a-49b4-81e4-e05c2d7f2784" /> |
+| <img alt="0.14.0 to 0.15.0" src="https://github.com/user-attachments/assets/184a5c74-b7b1-4c21-ada7-0cf2adca3549" /> | <img alt="Original" src="https://github.com/user-attachments/assets/bffd9ae6-2a4a-49b4-81e4-e05c2d7f2784" /> |
 
 
 ## Versions 0.13.0 to 0.13.1
